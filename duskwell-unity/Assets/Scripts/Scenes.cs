@@ -39,6 +39,7 @@ public partial class Game {
     { "merchant", new[] { "تحت مظلّةٍ مرقّعة، بين الصناديق والفوانيس الصغيرة، يبتسم تاجرٌ لكل من يحمل جيو… مِرزا.", "Under a patched awning, among crates and little lanterns, a merchant smiles at anyone carrying geo... Mirza." } },
     { "smith", new[] { "في ورشةٍ لا تنطفئ نارها، يضرب حدّادٌ ضخم الحديد كأنه يحادثه… قَرن.", "In a forge whose fire never dies, a huge smith strikes the iron as if talking to it... Qarn." } },
     { "wizard", new[] { "بين الشموع والنجوم المرسومة على الأرض، امرأةٌ تقرأ ما لم يحدث بعد… العرّافة سَراب.", "Among candles and stars drawn on the floor, a woman reads what has not happened yet... Sarab the Seer." } },
+    { "outfitter", new[] { "بين الأقمشة المعلّقة والإبر اللامعة، تخيط امرأةٌ ما يحتاجه المسافرون في الظلام… الخيّاطة نُسيبة.", "Among hanging cloths and gleaming needles, a woman sews what travellers need in the dark... Nusayba the Seamstress." } },
     { "trader", new[] { "رحّالةٌ يحمل على ظهره أكواماً من الخرائط الملفوفة، يعرف كل طريقٍ تحت الأرض… ويبيعه.", "A wayfarer with stacks of rolled maps on their back, who knows every road beneath the earth... and sells it." } },
   };
   bool MeetScene(string who, System.Action then) {
